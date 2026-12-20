@@ -189,9 +189,7 @@ function build(gltf) {
 }
 
 async function start() {
-  // the GLB beside this file (GitHub Pages, local server), else the copy hosted with the Claude artifact
-  let res = await fetch("model.glb").catch(() => null);
-  if (!res || !res.ok) res = await fetch("/_blob/36937c27ee56bd8232890471dfab2d5e");
+  const res = await fetch("model.glb");
   if (!res.ok) throw new Error("HTTP " + res.status);
   const total = +res.headers.get("Content-Length") || 0, rd = res.body.getReader(), parts = [];
   let got = 0;
