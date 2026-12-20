@@ -78,8 +78,8 @@ def main():
         ntri += len(F)
     # z-up (CAD) -> y-up (glTF)
     scene.apply_transform(trimesh.transformations.rotation_matrix(-np.pi / 2, [1, 0, 0]))
-    os.makedirs(os.path.join(outdir, "viewer"), exist_ok=True)
-    fn = os.path.join(outdir, "viewer", "model.glb")
+    os.makedirs(os.path.join(outdir, "docs", "viewer"), exist_ok=True)
+    fn = os.path.join(outdir, "docs", "viewer", "model.glb")
     scene.export(fn)
     print(f"wrote {fn}: {os.path.getsize(fn) / 1e6:.1f} MB, {ntri / 1e6:.2f} M triangles, {len(buckets)} meshes")
 

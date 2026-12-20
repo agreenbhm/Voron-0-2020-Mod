@@ -37,10 +37,11 @@ Do not revisit these.
 | `docs/parts_report.json` | part list | `assemble.py` |
 | `docs/slicing_report.json` | slicing results | `slice_all.py` |
 | `docs/ASSEMBLY_NOTES.md`, `README.md`, `AGENTS.md` (+ `CLAUDE.md`, which imports it) | | **handwritten**: update them when the design changes |
-| `renders/` | PNGs | `render_views.py ../renders overview\|corners\|motion\|exploded` |
-| `viewer/` | `index.html` (handwritten three.js), `model.glb` | `viewer_export.py` |
+| `docs/index.html` | GitHub Pages landing site, **handwritten**. At load time it fetches `docs/*.md` and the two JSON reports, so regenerated docs show up without edits. Repo name and release asset names are hard-coded at the top of its script | |
+| `docs/renders/` | PNGs | `render_views.py ../docs/renders overview\|corners\|motion\|exploded` |
+| `docs/viewer/` | `index.html` (handwritten three.js), `model.glb` | `viewer_export.py` |
 | `source/` | all code and config | |
-| release `v1.0` asset | `V0.2R1_2020_Master_Assembly.step.zip` (about 700 MB unzipped; gitignored, over GitHub's 100 MB limit) | `assemble.py --step-only` + zip |
+| release assets | `V0.2R1_2020_STLs.zip`, and `V0.2R1_2020_Master_Assembly.step.zip` (about 700 MB unzipped; gitignored, over GitHub's 100 MB limit) | `assemble.py --step-only` + zip |
 
 * **Generated working state:** `source/work/`, `source/.venv/` and `source/stock/`. All three are gitignored.
 * **Panels:** they have no STLs, only STEP and DXF.
@@ -110,13 +111,13 @@ Use `render_views.py` to look at results; read the PNGs back to check them visua
 
 ## Status (2026-12-20, release v1.0)
 
-* **Done:** the conversion, all the checks above, all exports, docs and renders.
+* **Done:** the conversion, all the checks above, all exports, docs and renders. The GitHub Pages site is `docs/`; the owner turns it on in the repo settings (branch `main`, folder `/docs`).
+* **After a rebuild:** upload the two release zips with `gh release upload <tag> V0.2R1_2020_STLs.zip V0.2R1_2020_Master_Assembly.step.zip --clobber` (or make a new release). The site links to `releases/latest/download/...`.
 * **Not physically tested.** The owner has the extrusions but has printed nothing yet. The next real-world step is printing the `Fit_Test_*` pieces.
 * **Not yet run:**
   * `setup.sh` and `rebuild.sh` have not been run end to end in this repo layout. Paths were updated from the dev workspace, so expect small path fixes on the first run.
   * `sim_dense.py` was last run before the final display-mount and feet edits. Both are static parts.
 * **Ideas not started:**
-  * GitHub Pages for `viewer/`. It falls back to `model.glb` when the hosted `/_blob/` URL is missing.
   * A Klipper config snippet. None is needed: the nozzle and bed both moved 5 mm, so the stock config stands (decision 3).
   * A physical-fit feedback loop: edit `profile.json`, then rebuild.
 

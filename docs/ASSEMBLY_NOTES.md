@@ -17,8 +17,8 @@ Build in the stock manual's order. This page lists only the steps that change on
 
 ## Corner stacks: drives and idlers
 
-![rear-right drive](../renders/explode_drive_rear_right.png)
-![front-left idler](../renders/explode_idler_front_left.png)
+![rear-right drive](renders/explode_drive_rear_right.png)
+![front-left idler](renders/explode_idler_front_left.png)
 
 * **Corner bearing axle.** The axle is now an M3x30 (stock: M3x35), and it no longer threads into the post: the 2020 bore is M5.
   * Drop an M3 hex nut into the trap under the lower block before the block goes onto the post.
@@ -37,7 +37,7 @@ Build in the stock manual's order. This page lists only the steps that change on
 
 ## XY joints and X beam
 
-![right XY joint](../renders/explode_xy_joint_right.png)
+![right XY joint](renders/explode_xy_joint_right.png)
 
 * **Beam seat.** The 2020 beam is 5 mm deeper than the 1515, so the lower block has a 5 mm pocket where the beam sits.
   * Print the block upside down, as stock, with **support on the build plate only**. The only area that needs it is the pocket floor, 5 mm above the bed. This is the one part in the set that needs support.
@@ -55,7 +55,7 @@ Build in the stock manual's order. This page lists only the steps that change on
 
 ## Z axis and bed
 
-![bed rear right](../renders/explode_bed_rear_right.png)
+![bed rear right](renders/explode_bed_rear_right.png)
 
 * **Z motor mount.**
   * Two M3 slot bolts go up into the rear bottom rail. That rail is now 2020, at y 63–83.
@@ -69,7 +69,7 @@ Build in the stock manual's order. This page lists only the steps that change on
 
 ## Feet and skirts
 
-![front-left foot](../renders/explode_foot_front_left.png)
+![front-left foot](renders/explode_foot_front_left.png)
 
 * **Feet.** Each foot bolts to its post with an M5x45 BHCS into the post's tapped bottom.
   * The accent's corner M2 self-tapper is 2 mm further out in X and Y than stock: 6 mm from the post axis instead of 4 mm. In its stock spot, the M5 head's counterbore would cut into its hole.

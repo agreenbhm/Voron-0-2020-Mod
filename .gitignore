@@ -1,6 +1,7 @@
 # full assembly STEP: too large for git, attached to the GitHub release instead
 /V0.2R1_2020_Master_Assembly.step
 /V0.2R1_2020_Master_Assembly.step.zip
+/V0.2R1_2020_STLs.zip
 # pipeline working state (made by source/setup.sh and source/rebuild.sh)
 source/.venv/
 source/work/

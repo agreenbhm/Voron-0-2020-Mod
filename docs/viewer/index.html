@@ -15,6 +15,7 @@ body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-se
 header{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline;padding:12px max(16px,2vw);border-bottom:1px solid var(--line)}
 h1{font:600 clamp(20px,2.4vw,30px)/1.05 "Space Grotesk",system-ui,sans-serif;margin:0}
 header p{margin:0;color:var(--mute);font-size:14px}
+.back{color:var(--ink);font-size:14px;text-decoration:underline;text-underline-offset:3px}
 #stage{position:relative;min-height:0}
 canvas{display:block;width:100%;height:100%;touch-action:none}
 #load{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font:500 16px "Space Grotesk",sans-serif;pointer-events:none}
@@ -40,6 +41,7 @@ input[type=range]{width:100%;accent-color:var(--acc);height:32px}
 <body>
 <header>
   <h1>V0.2 r1 on a 2020 frame</h1>
+  <a class="back" href="../">← Back to the mod page</a>
   <p>Every 1515 member replaced by 2020 at the same 120 mm build volume. Red marks the parts that were reshaped or made new.</p>
 </header>
 <div id="stage">
@@ -146,9 +148,9 @@ function build(gltf) {
 }
 
 async function start() {
-  // hosted copy first (artifact asset), then the GLB beside this file (local use)
-  let res = await fetch("/_blob/36937c27ee56bd8232890471dfab2d5e").catch(() => null);
-  if (!res || !res.ok) res = await fetch("model.glb");
+  // the GLB beside this file (GitHub Pages, local server), else the copy hosted with the Claude artifact
+  let res = await fetch("model.glb").catch(() => null);
+  if (!res || !res.ok) res = await fetch("/_blob/36937c27ee56bd8232890471dfab2d5e");
   if (!res.ok) throw new Error("HTTP " + res.status);
   const total = +res.headers.get("Content-Length") || 0, rd = res.body.getReader(), parts = [];
   let got = 0;

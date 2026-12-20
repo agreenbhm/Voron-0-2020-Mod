@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voron 0.2 R1 on 2020 extrusion (unofficial mod)</title>
+<meta name="description" content="An unofficial conversion of the Voron 0.2 R1 from 1515 to 2020 aluminium extrusion, with the 120 mm build volume kept. STLs, STEP, BOM, cut list, assembly notes and a 3D viewer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--ink:#151922;--mute:#5b6476;--line:#dfe3ea;--acc:#c8202a;--acc-ink:#fff;--soft:#fbecec;--cob:#2f5bd8;--code:#eef0f4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+a{color:var(--cob);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--cob);outline-offset:2px}
+h1,h2,h3,h4{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.15;margin:0}
+code{font:0.88em ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--code);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+img{max-width:100%;height:auto;display:block}
+
+nav{position:sticky;top:0;z-index:5;background:rgba(245,246,248,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .in{max-width:1180px;margin:0 auto;padding:0 20px;display:flex;gap:4px 18px;align-items:center;overflow-x:auto;white-space:nowrap;min-height:52px}
+nav b{font:700 15px "Space Grotesk",sans-serif;margin-right:8px}
+nav a{color:var(--ink);text-decoration:none;font-size:14px;padding:12px 0}
+nav a:hover{color:var(--acc)}
+
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header.hero{padding:48px 0 32px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:center}
+.tag{display:inline-block;font:600 12px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);background:var(--soft);border-radius:999px;padding:4px 10px;margin-bottom:14px}
+.hero h1{font-size:clamp(34px,5vw,58px);font-weight:700;letter-spacing:-.02em}
+.hero p.lede{font-size:clamp(17px,1.6vw,19px);color:var(--mute);margin:16px 0 24px;max-width:58ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;font:600 15px Inter,sans-serif;text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.btn:hover{border-color:var(--ink)}
+.btn.primary:hover{background:#a8161f;border-color:#a8161f}
+.hero figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.hero figcaption,.gallery figcaption{font-size:13px;color:var(--mute);padding:8px 14px 12px}
+.note{font-size:14px;color:var(--mute)}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:8px 0 8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat b{display:block;font:700 26px/1.1 "Space Grotesk",sans-serif;font-variant-numeric:tabular-nums}
+.stat span{font-size:14px;color:var(--mute)}
+
+section{padding:56px 0 8px}
+section>h2{font-size:clamp(26px,3vw,34px);margin-bottom:6px}
+section>.sub{color:var(--mute);margin:0 0 22px;max-width:75ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card ul{padding-left:20px;margin:8px 0 0}
+.card li{margin:4px 0}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:14px}
+.gallery figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.gallery a{display:block}
+
+#viewerbox{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#0d0f14;aspect-ratio:16/9;min-height:340px}
+#viewerbox img{width:100%;height:100%;object-fit:contain;background:#fff;opacity:.55}
+#viewerbox .over{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:10px;text-align:center;padding:20px}
+#viewerbox .over p{margin:0;color:var(--ink);font-weight:500;background:rgba(255,255,255,.85);padding:4px 10px;border-radius:6px}
+#viewerbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+button.btn{cursor:pointer}
+
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-bottom:12px}
+.tools input[type=search]{min-height:42px;padding:0 12px;border:1px solid var(--line);border-radius:8px;font:15px Inter,sans-serif;width:min(340px,100%);background:var(--card)}
+.tools label{display:flex;align-items:center;gap:8px;font-size:15px;cursor:pointer;min-height:42px}
+.tools input[type=checkbox]{width:18px;height:18px;accent-color:var(--acc)}
+.tablewrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;background:#f0f2f6;position:sticky;top:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tfoot td{font-weight:600;background:#f0f2f6;border-top:1px solid var(--line);border-bottom:0}
+.chip{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:1px}
+.chip.acc{background:var(--soft);color:var(--acc)}
+.chip.sup{background:#fff3d6;color:#7a4b00}
+.chip.fit{background:#e3ecff;color:#1d3f9e}
+td.file{min-width:290px}
+td.file a{font-weight:500}
+td.notes{color:var(--mute);min-width:260px}
+
+.md{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 26px 22px}
+.md h3{font-size:22px;margin:26px 0 8px}
+.md h4{font-size:18px;margin:20px 0 6px}
+.md p,.md li{max-width:90ch}
+.md table{margin:10px 0;display:block;overflow-x:auto;border:1px solid var(--line);border-radius:8px}
+.md img{border:1px solid var(--line);border-radius:10px;margin:10px 0;max-height:520px;width:auto}
+details.more{margin-top:14px}
+details.more>summary{cursor:pointer;font:600 17px "Space Grotesk",sans-serif;min-height:44px;display:flex;align-items:center}
+
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.dl a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+.dl a:hover{border-color:var(--acc)}
+.dl b{display:block;font:600 17px "Space Grotesk",sans-serif;margin-bottom:2px}
+.dl span{font-size:14px;color:var(--mute)}
+
+footer{margin-top:64px;border-top:1px solid var(--line);padding:28px 0 48px;color:var(--mute);font-size:14px}
+.err{color:var(--acc)}
+@media(max-width:860px){header.hero{grid-template-columns:1fr;padding-top:28px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><div class="in">
+  <b>V0.2 · 2020</b>
+  <a href="#overview">Overview</a><a href="#viewer">3D viewer</a><a href="#start">Start here</a><a href="#parts">Printed parts</a><a href="#bom">BOM &amp; cut list</a><a href="#assembly">Assembly</a><a href="#wiring">Wiring</a><a href="#downloads">Downloads</a>
+</div></nav>
+
+<div class="wrap">
+<header class="hero">
+  <div>
+    <span class="tag">Unofficial community mod</span>
+    <h1>Voron 0.2 R1 on 2020 extrusion</h1>
+    <p class="lede">The Voron 0.2 R1 with every 1515 extrusion replaced by 2020, at the stock 120 mm build volume. The frame grows outward; every printed part that touches it was regenerated from the official CAD and checked against it in simulation.</p>
+    <div class="btns">
+      <a class="btn primary" id="dl-stl" href="#downloads">Download all STLs</a>
+      <a class="btn" href="viewer/">Open the 3D viewer</a>
+      <a class="btn" id="gh" href="#">GitHub repository</a>
+    </div>
+    <p class="note">Not made or supported by Voron Design. Based on their open-source <a href="https://github.com/VoronDesign/Voron-0">Voron 0.2 R1</a> (GPL-3.0).</p>
+  </div>
+  <figure>
+    <a href="renders/overview_2020.png"><img src="renders/overview_2020.png" alt="Rendering of the converted printer; the printed parts regenerated for 2020 are orange" width="1400" height="1000"></a>
+    <figcaption>Orange: printed parts regenerated for 2020. Everything else is stock.</figcaption>
+  </figure>
+</header>
+
+<div class="stats" aria-label="At a glance">
+  <div class="stat"><b>120³ mm</b><span>build volume, unchanged</span></div>
+  <div class="stat"><b>240 × 240</b><span>footprint in mm (stock 230)</span></div>
+  <div class="stat"><b id="st-parts">70 + 3</b><span>changed STLs + fit-test pieces</span></div>
+  <div class="stat"><b id="st-print">≈ 64 h</b><span id="st-print-sub">to print the full set</span></div>
+  <div class="stat"><b>≈ 3×</b><span>frame stiffness vs 1515</span></div>
+  <div class="stat"><b>No change</b><span>to the stock Klipper config</span></div>
+</div>
+
+<section id="overview">
+  <h2>What changes</h2>
+  <p class="sub">The interior stays at 200 × 200 mm and every band of the frame grows from 15 to 20 mm outward. Inside, the rear cross rails, Z posts, X beam and bed frame become 2020 too, so a few things shift to make room.</p>
+  <div class="cols">
+    <div class="card"><h3>Frame and hardware</h3><ul>
+      <li>All 27 extrusions are 2020 (6 mm slot, B-type).</li>
+      <li>Extrusion ends are tapped <b>M5</b>; frame joints use M5 screws.</li>
+      <li>Printed parts bolt on with <b>M3 T-nuts</b> instead of hex nuts in the slot.</li>
+      <li>Panels grow to suit; DXF outlines are included for cutting.</li>
+    </ul></div>
+    <div class="card"><h3>Inside the machine</h3><ul>
+      <li>Bed, Z rails and toolhead move <b>5 mm forward</b>.</li>
+      <li>A/B motors and rear corner bearings move <b>5 mm back</b>.</li>
+      <li>Belts grow to <b>994 mm</b> each (stock layout: 970 mm).</li>
+      <li>Nozzle and bed moved together, so the <b>firmware config is unchanged</b>.</li>
+    </ul></div>
+    <div class="card"><h3>How it was checked</h3><ul>
+      <li>Every part against every frame member and every other part, compared with stock.</li>
+      <li>The gantry, toolhead and bed swept through 418 poses: no new collisions.</li>
+      <li>583 screw and insert fits compared with stock.</li>
+      <li>Every STL sliced in OrcaSlicer's strict mode.</li>
+    </ul></div>
+  </div>
+  <p class="note" style="margin-top:14px">The 17 design decisions and full check results are in the <a id="readme" href="#">README on GitHub</a>.</p>
+  <div class="gallery" style="margin-top:18px">
+    <figure><a href="renders/overview_stock.png"><img loading="lazy" src="renders/overview_stock.png" alt="The stock 1515 printer, for comparison"></a><figcaption>Stock 1515, for comparison</figcaption></figure>
+    <figure><a href="renders/motion_extremes.png"><img loading="lazy" src="renders/motion_extremes.png" alt="Toolhead and bed at the four travel extremes"></a><figcaption>The four travel extremes</figcaption></figure>
+    <figure><a href="renders/idler_relief_ymin.png"><img loading="lazy" src="renders/idler_relief_ymin.png" alt="XY joint parked inside the idler relief pocket at the front travel limit"></a><figcaption>XY joint in the idler relief at Y min</figcaption></figure>
+    <figure><a href="renders/corner_rear_right.png"><img loading="lazy" src="renders/corner_rear_right.png" alt="Rear-right corner close-up, stock and 2020"></a><figcaption>Rear-right corner</figcaption></figure>
+  </div>
+</section>
+
+<section id="viewer">
+  <h2>3D viewer</h2>
+  <p class="sub">The whole machine: orbit, hide assemblies, explode it, and highlight every part that changed. The model is a 31 MB download.</p>
+  <div id="viewerbox">
+    <img src="renders/overview_2020.png" alt="" loading="lazy">
+    <div class="over">
+      <button class="btn primary" id="loadviewer">Load the 3D model here</button>
+      <p><a href="viewer/">or open it full screen</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <h2>Start here</h2>
+  <p class="sub">This is a geometric conversion: it has been checked in simulation but not yet printed or built. Test the fit before committing to the full set.</p>
+  <div class="cols">
+    <div class="card"><h3>1. Print the fit test</h3>
+      <p>Three small pieces, about 50 minutes and 8 g: an end cap that keys into all four slots, a 25 mm M2 nut-strip piece and a 25 mm deck-insert piece. Try them on one of your beams.</p>
+      <p class="note">Too tight or loose? Edit <code>source/profile.json</code> and run <code>source/rebuild.sh</code> to regenerate every part.</p></div>
+    <div class="card"><h3>2. Print a corner</h3>
+      <p>Print one drive frame (lower and upper), one idler pair and one XY joint, and test-fit them on your extrusion.</p></div>
+    <div class="card"><h3>3. Print settings</h3>
+      <p>Stock Voron settings: ABS, 0.2 mm layers, 4 walls, 5 top and bottom layers, 40% infill. Parts are oriented for printing already.</p>
+      <p class="note">Only the two <b>XY Joint Lowers</b> need support, on the build plate only.</p></div>
+  </div>
+</section>
+
+<section id="parts">
+  <h2>Printed parts</h2>
+  <p class="sub">Every part below differs from stock; print all other parts from the <a href="https://github.com/VoronDesign/Voron-0/tree/Voron0.2r1/STLs">official V0.2 R1 STLs</a>. <code>[a]_</code> marks accent-colour parts, as in the official repo. Times and filament are from OrcaSlicer at the settings above.</p>
+  <div class="tools">
+    <input type="search" id="q" placeholder="Filter parts" aria-label="Filter parts">
+    <label><input type="checkbox" id="onlyacc"> Accent parts only</label>
+  </div>
+  <div class="tablewrap"><table>
+    <thead><tr><th>STL</th><th class="num">Qty</th><th class="num">Print time</th><th class="num">Filament</th><th>What changed</th></tr></thead>
+    <tbody id="partrows"><tr><td colspan="5">Loading the part list…</td></tr></tbody>
+    <tfoot><tr><td id="tot-label">Full set</td><td class="num" id="tot-qty"></td><td class="num" id="tot-time"></td><td class="num" id="tot-g"></td><td></td></tr></tfoot>
+  </table></div>
+  <p class="note" id="moved"></p>
+</section>
+
+<section id="bom">
+  <h2>BOM and cut list</h2>
+  <p class="sub">Extrusion cut list, frame geometry, panel sizes and every hardware change from the stock BOM.</p>
+  <div class="md" id="md-bom"><p>Loading…</p></div>
+</section>
+
+<section id="assembly">
+  <h2>Assembly</h2>
+  <p class="sub">Build in the order of the stock Voron manual. These are only the steps that change on the 2020 frame.</p>
+  <div class="md" id="md-asm"><p>Loading…</p></div>
+</section>
+
+<section id="wiring">
+  <h2>Wiring, belts and stiffness</h2>
+  <p class="sub">Every cable run is 2–10 mm longer except the umbilical to the electronics, which is 6 mm shorter. Adding 10–20 mm to a stock harness covers it.</p>
+  <div class="md" id="md-wire"><p>Loading…</p></div>
+  <details class="more"><summary>Frame stiffness, 1515 vs 2020</summary>
+    <div class="md" id="md-stiff"><p>Loading…</p></div>
+  </details>
+</section>
+
+<section id="downloads">
+  <h2>Downloads</h2>
+  <p class="sub">Everything is also in the GitHub repository. The zips are attached to the latest release.</p>
+  <div class="dl" id="dls"></div>
+</section>
+
+<footer>
+  <p><b>Unofficial.</b> This mod is not made, reviewed or supported by Voron Design, so please don't ask them or their Discord for help with it. Voron Design owns the Voron name and logo.</p>
+  <p>Based on the <a href="https://github.com/VoronDesign/Voron-0">Voron 0.2 R1</a> by <a href="https://vorondesign.com">Voron Design</a>, licensed GPL-3.0. This mod is released under the same license.</p>
+</footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.5.0/dist/purify.min.js"></script>
+<script>
+{
+const REPO = "agreenbhm/Voron-0-2020-Mod";
+const GH = `https://github.com/${REPO}`;
+const RAW = `${GH}/raw/main/`;
+const REL = `${GH}/releases/latest/download/`;
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const enc = p => p.split("/").map(encodeURIComponent).join("/");
+
+$("gh").href = GH;
+$("readme").href = `${GH}#readme`;
+$("dl-stl").href = REL + "V0.2R1_2020_STLs.zip";
+
+// ---------- downloads
+const DL = [
+  [REL + "V0.2R1_2020_STLs.zip", "All STLs (zip)", "70 changed parts + 3 fit-test pieces, print-oriented"],
+  [REL + "V0.2R1_2020_Master_Assembly.step.zip", "Full assembly STEP (zip)", "123 MB, about 700 MB unzipped; original tree, colours and names"],
+  [`${GH}/tree/main/STEP_parts`, "Part STEPs", "every changed part, the resized panels and the frame on its own"],
+  [`${GH}/tree/main/DXF`, "Panel DXFs", "9 resized panel outlines for laser or router cutting (3 mm)"],
+  [`${GH}/tree/main/STLs`, "Individual STLs", "browse and download single files on GitHub"],
+  ["viewer/model.glb", "3D model (GLB)", "31 MB, opens in any glTF viewer"],
+  [`${GH}/tree/main/source`, "Source pipeline", "CadQuery scripts that generate and check everything"],
+  [`${GH}/archive/refs/heads/main.zip`, "Whole repository (zip)", "every file above except the release zips"],
+];
+$("dls").innerHTML = DL.map(([h, t, d]) => `<a href="${esc(h)}"><b>${esc(t)}</b><span>${esc(d)}</span></a>`).join("");
+
+// ---------- viewer on demand
+$("loadviewer").addEventListener("click", () => {
+  const f = document.createElement("iframe");
+  f.src = "viewer/"; f.title = "3D viewer of the converted printer"; f.allow = "fullscreen";
+  $("viewerbox").replaceChildren(f);
+});
+
+// ---------- markdown
+const get = async (u, kind = "text") => { const r = await fetch(u); if (!r.ok) throw new Error(`${u}: HTTP ${r.status}`); return r[kind](); };
+function render(el, md) {
+  const html = DOMPurify.sanitize(marked.parse(md), {FORBID_TAGS: ["style", "form", "input", "button"], FORBID_ATTR: ["style"]});
+  el.innerHTML = html;
+  el.querySelectorAll("h1").forEach(h => h.remove());
+  el.querySelectorAll("h3").forEach(h => { const n = document.createElement("h4"); n.innerHTML = h.innerHTML; h.replaceWith(n); });
+  el.querySelectorAll("h2").forEach(h => { const n = document.createElement("h3"); n.innerHTML = h.innerHTML; h.replaceWith(n); });
+  el.querySelectorAll("img").forEach(i => { i.loading = "lazy"; });
+}
+const fail = (el, file, e) => {
+  el.innerHTML = `<p class="err">Couldn't load this section (${esc(e.message)}). Read <a href="${esc(GH)}/blob/main/docs/${esc(file)}">${esc(file)} on GitHub</a>.</p>`;
+};
+const MD = {"md-asm": "ASSEMBLY_NOTES.md", "md-wire": "wiring_and_belts.md", "md-stiff": "stiffness.md"};
+const mdReady = typeof marked !== "undefined" && typeof DOMPurify !== "undefined";
+for (const [id, f] of Object.entries(MD)) {
+  if (!mdReady) { fail($(id), f, new Error("renderer unavailable")); continue; }
+  get(f).then(t => render($(id), t)).catch(e => fail($(id), f, e));
+}
+
+// ---------- BOM + part table
+const fmtT = s => { const m = Math.round(s / 60); return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, "0")}`; };
+Promise.all([get("BOM_and_cut_list.md"), get("parts_report.json", "json"), get("slicing_report.json", "json")]).then(([bom, rep, sl]) => {
+  // part notes from the BOM's printed-parts table; render the rest of the BOM
+  const parts = bom.split(/\n(?=## )/);
+  const pp = parts.find(s => s.startsWith("## Printed parts")) || "";
+  const notes = {};
+  for (const line of pp.split("\n")) {
+    const m = line.match(/^\|(.+?)\|\s*\d+\s*\|[^|]*\|\s*(.*?)\s*\|$/);
+    if (m) for (const f of m[1].matchAll(/`([^`]+\.stl)`/g)) notes[f[1]] = m[2];
+  }
+  const moved = pp.match(/^Printed parts that only move.*$/m);
+  if (moved) $("moved").textContent = moved[0];
+  if (mdReady) render($("md-bom"), parts.filter(s => !s.startsWith("## Printed parts")).join("\n"));
+  else fail($("md-bom"), "BOM_and_cut_list.md", new Error("renderer unavailable"));
+
+  const S = Object.fromEntries(sl.map(r => [r.stl, r]));
+  const rows = [];
+  for (const e of rep.exported) {
+    if (e.panel) continue;
+    for (const f of e.file.split(" + ")) rows.push({stl: f + ".stl", qty: e.qty, note: notes[f + ".stl"] || ""});
+  }
+  rows.sort((a, b) => a.stl.replace(/^\[a\]_/, "").localeCompare(b.stl.replace(/^\[a\]_/, "")));
+  const fit = sl.filter(r => r.stl.startsWith("Fit_Test")).map(r => ({stl: r.stl, qty: 1, note: "fit-test coupon: print this first", fit: true}));
+  const all = fit.concat(rows);
+  for (const r of all) { const s = S[r.stl] || {}; r.t = s.time_s || 0; r.g = s.grams || 0; r.sup = !!s.support; r.acc = r.stl.startsWith("[a]_"); }
+
+  const tb = $("partrows");
+  const draw = () => {
+    const q = $("q").value.trim().toLowerCase(), oa = $("onlyacc").checked;
+    const vis = all.filter(r => (!oa || r.acc) && (!q || (r.stl + " " + r.note).toLowerCase().includes(q)));
+    tb.innerHTML = vis.map(r => `<tr>
+      <td class="file"><a href="${esc(RAW + "STLs/" + enc(r.stl))}" download>${esc(r.stl).replace(/_/g, "_<wbr>")}</a>${r.acc ? '<span class="chip acc">accent</span>' : ""}${r.sup ? '<span class="chip sup">support</span>' : ""}${r.fit ? '<span class="chip fit">fit test</span>' : ""}</td>
+      <td class="num">${r.qty}</td><td class="num">${r.t ? fmtT(r.t) : "–"}</td><td class="num">${r.g ? r.g.toFixed(1) + " g" : "–"}</td>
+      <td class="notes">${esc(r.note)}</td></tr>`).join("") || '<tr><td colspan="5">No parts match.</td></tr>';
+    const parts = vis.filter(r => !r.fit);
+    const T = parts.reduce((a, r) => a + r.qty * r.t, 0), G = parts.reduce((a, r) => a + r.qty * r.g, 0);
+    $("tot-label").textContent = (q || oa ? "Shown" : "Full set") + " (without fit test)";
+    $("tot-qty").textContent = parts.reduce((a, r) => a + r.qty, 0);
+    $("tot-time").textContent = fmtT(T); $("tot-g").textContent = Math.round(G) + " g";
+  };
+  $("q").addEventListener("input", draw); $("onlyacc").addEventListener("change", draw);
+  draw();
+  const T = rows.reduce((a, r) => a + r.qty * r.t, 0), G = rows.reduce((a, r) => a + r.qty * r.g, 0);
+  $("st-print").textContent = `≈ ${Math.round(T / 3600)} h`;
+  $("st-print-sub").textContent = `and ${Math.round(G)} g of ABS for the full set`;
+  $("st-parts").textContent = `${rows.length} + ${fit.length}`;
+}).catch(e => {
+  $("partrows").innerHTML = `<tr><td colspan="5" class="err">Couldn't load the part list (${esc(e.message)}). Browse <a href="${esc(GH)}/tree/main/STLs">the STLs on GitHub</a>.</td></tr>`;
+  fail($("md-bom"), "BOM_and_cut_list.md", e);
+});
+}
+</script>
+</body>
+</html>

@@ -37,7 +37,9 @@ step "wire / belt lengths"                     $PY wires.py "$OUT/docs/wiring_an
 step "frame stiffness 1515 vs 2020"           $PY stiffness.py "$OUT/docs/stiffness.md"
 step "browser viewer (GLB)"                    $PY viewer_export.py "$OUT"
 step "slice every STL (OrcaSlicer)"           $PY slice_all.py "$OUT/STLs" "$OUT/docs/slicing_report.json" 3
+# release assets (too large or too many files for git downloads): the master STEP and all STLs
 (cd "$OUT" && rm -f V0.2R1_2020_Master_Assembly.step.zip && zip -q -9 V0.2R1_2020_Master_Assembly.step.zip V0.2R1_2020_Master_Assembly.step)
+(cd "$OUT" && rm -f V0.2R1_2020_STLs.zip && zip -q -9 -r V0.2R1_2020_STLs.zip STLs)
 # keep a copy of the source beside the output, unless this already is that copy
 if [[ "$(cd "$OUT" && pwd -P)/source" != "$(pwd -P)" ]]; then
   mkdir -p "$OUT/source" && cp -f ./*.py ./*.sh profile.json print_orient.json requirements.txt "$OUT/source/" && cp -Rf slicer "$OUT/source/"

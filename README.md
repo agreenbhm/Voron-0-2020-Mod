@@ -10,15 +10,16 @@ The stock Voron 0.2 R1, regenerated for a 2020 frame (20 x 20 mm, 6 mm slot). **
 * **Firmware:** unchanged from your stock V0.2 config (see decision 3).
 * **Extrusion profile:** `source/profile.json` (slot 6.2, lip 1.8, cavity 11 × 6.1, bore 4.2 tapped M5), from the seller drawing of the beams actually bought. A fit-test coupon checks it in about 50 minutes of printing.
 * **Printing:** every STL slices clean in OrcaSlicer in the official Voron orientation where one exists. Only the two XY Joint Lowers need support (build plate only). The full set is about 64 h and 713 g of ABS.
-* **Full assembly STEP:** about 700 MB, too large for git. Download `V0.2R1_2020_Master_Assembly.step.zip` (123 MB) from the [latest release](../../releases/latest).
-* **Browse it in 3D:** serve `viewer/` with any local web server (for example `python3 -m http.server` inside it) and open it in a browser, or load `viewer/model.glb` in any glTF viewer. The viewer can hide assemblies, explode the model and highlight every changed part.
+* **Website:** https://agreenbhm.github.io/Voron-0-2020-Mod/ (GitHub Pages from `docs/`): overview, 3D viewer, part list with downloads, BOM and assembly notes.
+* **Full assembly STEP:** about 700 MB, too large for git. Download `V0.2R1_2020_Master_Assembly.step.zip` (123 MB) from the [latest release](../../releases/latest), which also has every STL in one zip.
+* **Browse it in 3D:** serve `docs/viewer/` with any local web server (for example `python3 -m http.server` inside it) and open it in a browser, or load `docs/viewer/model.glb` in any glTF viewer. The viewer can hide assemblies, explode the model and highlight every changed part.
 
-![2020 conversion](renders/overview_2020.png)
-(orange = printed parts regenerated for 2020; compare `renders/overview_stock.png`)
+![2020 conversion](docs/renders/overview_2020.png)
+(orange = printed parts regenerated for 2020; compare `docs/renders/overview_stock.png`)
 
-![travel extremes](renders/motion_extremes.png)
+![travel extremes](docs/renders/motion_extremes.png)
 
-![idler relief at Y min](renders/idler_relief_ymin.png)
+![idler relief at Y min](docs/renders/idler_relief_ymin.png)
 (XY joint, translucent blue, parked at the front travel limit inside the idler relief pocket)
 
 ## What's in this repository
@@ -35,8 +36,9 @@ The stock Voron 0.2 R1, regenerated for a 2020 frame (20 x 20 mm, 6 mm slot). **
 | [`docs/stiffness.md`](docs/stiffness.md) | Frame stiffness, 1515 vs 2020, from a beam-element model of the extrusion frame. |
 | `docs/slicing_report.json` | OrcaSlicer result for every STL: print time, filament and any warning. |
 | `docs/parts_report.json` | Machine-readable version of the printed part list. |
-| `viewer/` | A browser viewer (`index.html`) and a 31 MB lightweight copy of the assembly (`model.glb`). |
-| `renders/` | Overview (2020 vs stock), corner close-ups, the four motion extremes, the idler relief at Y min, and exploded views of the changed areas (`explode_*.png`). |
+| `docs/index.html` | The GitHub Pages site. It reads the BOM, notes and reports in `docs/` at load time, so it stays current when they are regenerated. |
+| `docs/viewer/` | A browser viewer (`index.html`) and a 31 MB lightweight copy of the assembly (`model.glb`). |
+| `docs/renders/` | Overview (2020 vs stock), corner close-ups, the four motion extremes, the idler relief at Y min, and exploded views of the changed areas (`explode_*.png`). |
 | `AGENTS.md`, `CLAUDE.md` | Working context for AI coding agents: how the pipeline works, how to check changes, current status. |
 | `source/` | The parametric and automation source that produced everything here. `setup.sh` prepares it once; `rebuild.sh` reruns the whole pipeline from `profile.json`. |
 
@@ -189,7 +191,7 @@ It runs, in order:
 14. `viewer_export.py`
 15. `slice_all.py`
 
-Then it zips the master STEP. Each step logs to `source/work/rebuild_<step>.log`, and the script stops at the first failure. `official_orient.py` produced `print_orient.json` from the official Voron STL repository. It is not in the loop; rerun it only if the official STLs change. `render_views.py ../renders overview|corners|motion|exploded` makes the images.
+Then it zips the master STEP and the STLs, which are release assets. Each step logs to `source/work/rebuild_<step>.log`, and the script stops at the first failure. `official_orient.py` produced `print_orient.json` from the official Voron STL repository. It is not in the loop; rerun it only if the official STLs change. `render_views.py ../docs/renders overview|corners|motion|exploded` makes the images.
 
 | File | What |
 |---|---|
