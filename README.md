@@ -37,6 +37,7 @@ The stock Voron 0.2 R1, regenerated for a 2020 frame (20 x 20 mm, 6 mm slot). **
 | `docs/parts_report.json` | Machine-readable version of the printed part list. |
 | `viewer/` | A browser viewer (`index.html`) and a 31 MB lightweight copy of the assembly (`model.glb`). |
 | `renders/` | Overview (2020 vs stock), corner close-ups, the four motion extremes, the idler relief at Y min, and exploded views of the changed areas (`explode_*.png`). |
+| `AGENTS.md`, `CLAUDE.md` | Working context for AI coding agents: how the pipeline works, how to check changes, current status. |
 | `source/` | The parametric and automation source that produced everything here. `setup.sh` prepares it once; `rebuild.sh` reruns the whole pipeline from `profile.json`. |
 
 ## Design decisions
