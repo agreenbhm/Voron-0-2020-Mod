@@ -36,6 +36,12 @@ step "BOM, cut list, README"                   $PY bom.py "$OUT"
 step "wire / belt lengths"                     $PY wires.py "$OUT/docs/wiring_and_belts.md"
 step "frame stiffness 1515 vs 2020"           $PY stiffness.py "$OUT/docs/stiffness.md"
 step "browser viewer (GLB)"                    $PY viewer_export.py "$OUT"
+# compress the viewer model (meshopt + quantization, about 48 -> 11 MB) when Node.js is available; the viewer reads either
+if command -v npx >/dev/null; then
+  step "compress the viewer model (gltf-transform)" npx --yes @gltf-transform/cli@4.5.1 meshopt "$OUT/docs/viewer/model.glb" "$OUT/docs/viewer/model.glb"
+else
+  print "skipping viewer model compression: install Node.js for npx"
+fi
 step "slice every STL (OrcaSlicer)"           $PY slice_all.py "$OUT/STLs" "$OUT/docs/slicing_report.json" 3
 # release assets (too large or too many files for git downloads): the master STEP and all STLs
 (cd "$OUT" && rm -f V0.2R1_2020_Master_Assembly.step.zip && zip -q -9 V0.2R1_2020_Master_Assembly.step.zip V0.2R1_2020_Master_Assembly.step)

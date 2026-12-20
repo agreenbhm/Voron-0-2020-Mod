@@ -80,7 +80,9 @@ def main():
     scene.apply_transform(trimesh.transformations.rotation_matrix(-np.pi / 2, [1, 0, 0]))
     os.makedirs(os.path.join(outdir, "docs", "viewer"), exist_ok=True)
     fn = os.path.join(outdir, "docs", "viewer", "model.glb")
-    scene.export(fn)
+    # vertex normals: each B-rep face has its own vertices, so shading is smooth within a face and sharp at
+    # its edges. Without them the viewer's lighting has nothing to work with and every surface renders black.
+    scene.export(fn, include_normals=True)
     print(f"wrote {fn}: {os.path.getsize(fn) / 1e6:.1f} MB, {ntri / 1e6:.2f} M triangles, {len(buckets)} meshes")
 
 

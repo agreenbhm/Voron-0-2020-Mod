@@ -21,6 +21,7 @@ img{max-width:100%;height:auto;display:block}
 nav{position:sticky;top:0;z-index:5;background:rgba(245,246,248,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav .in{max-width:1180px;margin:0 auto;padding:0 20px;display:flex;gap:4px 18px;align-items:center;overflow-x:auto;white-space:nowrap;min-height:52px}
 nav b{font:700 15px "Space Grotesk",sans-serif;margin-right:8px}
+nav a,nav b{flex:none}
 nav a{color:var(--ink);text-decoration:none;font-size:14px;padding:12px 0}
 nav a:hover{color:var(--acc)}
 
@@ -56,7 +57,7 @@ section>.sub{color:var(--mute);margin:0 0 22px;max-width:75ch}
 .gallery figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .gallery a{display:block}
 
-#viewerbox{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#0d0f14;aspect-ratio:16/9;min-height:340px}
+#viewerbox{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#e4e8ef;aspect-ratio:16/9;min-height:340px}
 #viewerbox img{width:100%;height:100%;object-fit:contain;background:#fff;opacity:.55}
 #viewerbox .over{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:10px;text-align:center;padding:20px}
 #viewerbox .over p{margin:0;color:var(--ink);font-weight:500;background:rgba(255,255,255,.85);padding:4px 10px;border-radius:6px}
@@ -100,6 +101,7 @@ details.more>summary{cursor:pointer;font:600 17px "Space Grotesk",sans-serif;min
 footer{margin-top:64px;border-top:1px solid var(--line);padding:28px 0 48px;color:var(--mute);font-size:14px}
 .err{color:var(--acc)}
 @media(max-width:860px){header.hero{grid-template-columns:1fr;padding-top:28px}}
+@media(max-width:760px){#viewerbox{aspect-ratio:auto;height:78vh;height:78svh;min-height:420px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -171,7 +173,7 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:28px 0 48px;colo
 
 <section id="viewer">
   <h2>3D viewer</h2>
-  <p class="sub">The whole machine: orbit, hide assemblies, explode it, and highlight every part that changed. The model is a 31 MB download.</p>
+  <p class="sub">The whole machine: orbit, hide assemblies, explode it, and highlight every part that changed. The model is an 11 MB download.</p>
   <div id="viewerbox">
     <img src="renders/overview_2020.png" alt="" loading="lazy">
     <div class="over">
@@ -267,7 +269,7 @@ const DL = [
   [`${GH}/tree/main/STEP_parts`, "Part STEPs", "every changed part, the resized panels and the frame on its own"],
   [`${GH}/tree/main/DXF`, "Panel DXFs", "9 resized panel outlines for laser or router cutting (3 mm)"],
   [`${GH}/tree/main/STLs`, "Individual STLs", "browse and download single files on GitHub"],
-  ["viewer/model.glb", "3D model (GLB)", "31 MB, opens in any glTF viewer"],
+  ["viewer/model.glb", "3D model (GLB)", "11 MB (meshopt-compressed glTF), opens in three.js, Blender and most modern glTF viewers"],
   [`${GH}/tree/main/source`, "Source pipeline", "CadQuery scripts that generate and check everything"],
   [`${GH}/archive/refs/heads/main.zip`, "Whole repository (zip)", "every file above except the release zips"],
 ];

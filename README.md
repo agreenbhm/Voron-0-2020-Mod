@@ -37,7 +37,7 @@ The stock Voron 0.2 R1, regenerated for a 2020 frame (20 x 20 mm, 6 mm slot). **
 | `docs/slicing_report.json` | OrcaSlicer result for every STL: print time, filament and any warning. |
 | `docs/parts_report.json` | Machine-readable version of the printed part list. |
 | `docs/index.html` | The GitHub Pages site. It reads the BOM, notes and reports in `docs/` at load time, so it stays current when they are regenerated. |
-| `docs/viewer/` | A browser viewer (`index.html`) and a 31 MB lightweight copy of the assembly (`model.glb`). |
+| `docs/viewer/` | A browser viewer (`index.html`) and an 11 MB lightweight copy of the assembly (`model.glb`, meshopt-compressed glTF). |
 | `docs/renders/` | Overview (2020 vs stock), corner close-ups, the four motion extremes, the idler relief at Y min, and exploded views of the changed areas (`explode_*.png`). |
 | `AGENTS.md`, `CLAUDE.md` | Working context for AI coding agents: how the pipeline works, how to check changes, current status. |
 | `source/` | The parametric and automation source that produced everything here. `setup.sh` prepares it once; `rebuild.sh` reruns the whole pipeline from `profile.json`. |
@@ -166,7 +166,7 @@ All checks use the exact B-rep geometry (OpenCascade booleans), not meshes.
 
 ## How it was made (source/)
 
-Python with CadQuery/OpenCascade. Scripts always run with `python -I`. You need [uv](https://docs.astral.sh/uv/), curl and unzip, plus [OrcaSlicer](https://github.com/SoftFever/OrcaSlicer) at `/Applications/OrcaSlicer.app` for the slicing step. It was developed on macOS; Linux should work if you edit that path.
+Python with CadQuery/OpenCascade. Scripts always run with `python -I`. You need [uv](https://docs.astral.sh/uv/), curl and unzip, optionally Node.js (to compress the viewer model), plus [OrcaSlicer](https://github.com/SoftFever/OrcaSlicer) at `/Applications/OrcaSlicer.app` for the slicing step. It was developed on macOS; Linux should work if you edit that path.
 
 ```
 cd source

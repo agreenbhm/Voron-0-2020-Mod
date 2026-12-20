@@ -39,7 +39,7 @@ Do not revisit these.
 | `docs/ASSEMBLY_NOTES.md`, `README.md`, `AGENTS.md` (+ `CLAUDE.md`, which imports it) | | **handwritten**: update them when the design changes |
 | `docs/index.html` | GitHub Pages landing site, **handwritten**. At load time it fetches `docs/*.md` and the two JSON reports, so regenerated docs show up without edits. Repo name and release asset names are hard-coded at the top of its script | |
 | `docs/renders/` | PNGs | `render_views.py ../docs/renders overview\|corners\|motion\|exploded` |
-| `docs/viewer/` | `index.html` (handwritten three.js), `model.glb` | `viewer_export.py` |
+| `docs/viewer/` | `index.html` (handwritten three.js r147 UMD: light theme, studio environment light, bottom-sheet controls on phones), `model.glb` | `viewer_export.py` (with vertex normals: without them every surface renders black), then `gltf-transform meshopt` in `rebuild.sh` |
 | `source/` | all code and config | |
 | release assets | `V0.2R1_2020_STLs.zip`, and `V0.2R1_2020_Master_Assembly.step.zip` (about 700 MB unzipped; gitignored, over GitHub's 100 MB limit) | `assemble.py --step-only` + zip |
 
