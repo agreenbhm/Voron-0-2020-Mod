@@ -1,0 +1,659 @@
+[
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 9266.623,
+  "grams": 30.7717,
+  "layers": 137,
+  "warnings": [],
+  "stl": "A_Drive_Frame_Lower_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 6651.393,
+  "grams": 20.6689,
+  "layers": 137,
+  "warnings": [],
+  "stl": "A_Drive_Frame_Upper_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 1659.157,
+  "grams": 4.6781,
+  "layers": 82,
+  "warnings": [],
+  "stl": "A_Idler_Lower_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 3503.721,
+  "grams": 11.2738,
+  "layers": 182,
+  "warnings": [],
+  "stl": "A_Idler_Upper_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 9275.325,
+  "grams": 30.7655,
+  "layers": 137,
+  "warnings": [],
+  "stl": "B_Drive_Frame_Lower_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 6663.865,
+  "grams": 20.6766,
+  "layers": 137,
+  "warnings": [],
+  "stl": "B_Drive_Frame_Upper_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 2809.971,
+  "grams": 8.5746,
+  "layers": 127,
+  "warnings": [],
+  "stl": "B_Idler_Lower_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 2340.707,
+  "grams": 7.3596,
+  "layers": 137,
+  "warnings": [],
+  "stl": "B_Idler_Upper_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 387.342,
+  "grams": 1.4227,
+  "layers": 23,
+  "warnings": [],
+  "stl": "Deck_Panel_Slot_Insert_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 1661.042,
+  "grams": 4.0056,
+  "layers": 135,
+  "warnings": [],
+  "stl": "Display_Mounts_2020_left.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 1651.58,
+  "grams": 4.0057,
+  "layers": 135,
+  "warnings": [],
+  "stl": "Display_Mounts_2020_right.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 2089.668,
+  "grams": 6.3236,
+  "layers": 50,
+  "warnings": [],
+  "stl": "Door_Handle_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 595.304,
+  "grams": 1.5149,
+  "layers": 45,
+  "warnings": [],
+  "stl": "Door_Latch_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 641.223,
+  "grams": 1.6264,
+  "layers": 49,
+  "warnings": [],
+  "stl": "Drag_Chain_Spacer_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 6893.835,
+  "grams": 21.9827,
+  "layers": 217,
+  "warnings": [],
+  "stl": "Filament_Runout_Sensor_Foot_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 152.212,
+  "grams": 0.3545,
+  "layers": 23,
+  "warnings": [],
+  "stl": "Fit_Test_Deck_Insert_25mm_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 2603.817,
+  "grams": 7.2163,
+  "layers": 155,
+  "warnings": [],
+  "stl": "Fit_Test_End_Cap_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 298.473,
+  "grams": 0.7937,
+  "layers": 20,
+  "warnings": [],
+  "stl": "Fit_Test_Nut_Strip_25mm_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 886.46,
+  "grams": 3.0959,
+  "layers": 24,
+  "warnings": [],
+  "stl": "Front_Bottom_Left_Clip_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 879.057,
+  "grams": 2.9696,
+  "layers": 24,
+  "warnings": [],
+  "stl": "Front_Bottom_Right_Hinge_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 5074.997,
+  "grams": 16.9672,
+  "layers": 159,
+  "warnings": [],
+  "stl": "Front_Left_Foot_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 2951.551,
+  "grams": 8.5234,
+  "layers": 85,
+  "warnings": [],
+  "stl": "Front_Left_Skirt_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 5060.408,
+  "grams": 16.9543,
+  "layers": 159,
+  "warnings": [],
+  "stl": "Front_Right_Foot_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 2970.47,
+  "grams": 8.5244,
+  "layers": 85,
+  "warnings": [],
+  "stl": "Front_Right_Skirt_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 1298.673,
+  "grams": 4.6945,
+  "layers": 24,
+  "warnings": [],
+  "stl": "Front_Top_Left_Clip_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 1235.484,
+  "grams": 4.2872,
+  "layers": 24,
+  "warnings": [],
+  "stl": "Front_Top_Right_Hinge_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 4783.349,
+  "grams": 14.027,
+  "layers": 85,
+  "warnings": [],
+  "stl": "Headless_Skirt_Insert_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 3011.325,
+  "grams": 9.4955,
+  "layers": 111,
+  "warnings": [],
+  "stl": "Hinge_A_Bottom_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 1547.003,
+  "grams": 4.5341,
+  "layers": 100,
+  "warnings": [],
+  "stl": "Hinge_A_Top_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 3010.303,
+  "grams": 9.4958,
+  "layers": 111,
+  "warnings": [],
+  "stl": "Hinge_B_Bottom_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 1543.197,
+  "grams": 4.5359,
+  "layers": 100,
+  "warnings": [],
+  "stl": "Hinge_B_Top_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 929.13,
+  "grams": 3.0902,
+  "layers": 22,
+  "warnings": [],
+  "stl": "Left_Bottom_Panel_Clip_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 1516.315,
+  "grams": 5.2937,
+  "layers": 22,
+  "warnings": [],
+  "stl": "Left_Top_Panel_Clip_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 991.297,
+  "grams": 3.1909,
+  "layers": 27,
+  "warnings": [],
+  "stl": "Lower_Hinge_Clip_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 507.474,
+  "grams": 1.5639,
+  "layers": 22,
+  "warnings": [],
+  "stl": "Lower_Left_Clip_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 511.459,
+  "grams": 1.5717,
+  "layers": 22,
+  "warnings": [],
+  "stl": "Lower_Right_Clip_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 1725.539,
+  "grams": 4.4962,
+  "layers": 20,
+  "warnings": [],
+  "stl": "M2_Nut_Strip_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 16482.952,
+  "grams": 53.3964,
+  "layers": 285,
+  "warnings": [],
+  "stl": "Mains_Inlet_Foot_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 442.427,
+  "grams": 1.2645,
+  "layers": 22,
+  "warnings": [],
+  "stl": "Middle_Panel_Clip_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 5131.62,
+  "grams": 16.1,
+  "layers": 161,
+  "warnings": [],
+  "stl": "Rear_Bed_Mount_Left_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 6799.194,
+  "grams": 20.1542,
+  "layers": 161,
+  "warnings": [],
+  "stl": "Rear_Bed_Mount_Right_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 734.213,
+  "grams": 2.5408,
+  "layers": 22,
+  "warnings": [],
+  "stl": "Rear_Left_Bottom_Clip_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 739.51,
+  "grams": 2.5394,
+  "layers": 22,
+  "warnings": [],
+  "stl": "Rear_Right_Bottom_Clip_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 5887.064,
+  "grams": 19.2103,
+  "layers": 159,
+  "warnings": [],
+  "stl": "Rear_Right_Foot_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 930.357,
+  "grams": 3.0908,
+  "layers": 22,
+  "warnings": [],
+  "stl": "Right_Bottom_Side_Panel_Clip_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 1514.889,
+  "grams": 5.2914,
+  "layers": 22,
+  "warnings": [],
+  "stl": "Right_Top_Panel_Clip_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 5086.596,
+  "grams": 15.166,
+  "layers": 85,
+  "warnings": [],
+  "stl": "Side_Skirts_Left_2020_front_half.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 5130.569,
+  "grams": 15.1661,
+  "layers": 85,
+  "warnings": [],
+  "stl": "Side_Skirts_Left_2020_rear_half.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 5123.842,
+  "grams": 15.1597,
+  "layers": 85,
+  "warnings": [],
+  "stl": "Side_Skirts_Right_2020_front_half.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 5076.932,
+  "grams": 15.1601,
+  "layers": 85,
+  "warnings": [],
+  "stl": "Side_Skirts_Right_2020_rear_half.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 7416.005,
+  "grams": 23.5569,
+  "layers": 100,
+  "warnings": [],
+  "stl": "Spool_Holder_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 5333.575,
+  "grams": 16.3529,
+  "layers": 117,
+  "warnings": [],
+  "stl": "Stealth_Bed_Front_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 535.787,
+  "grams": 0.5712,
+  "layers": 114,
+  "warnings": [],
+  "stl": "Strain_Relief_Spacer_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 3122.708,
+  "grams": 9.8556,
+  "layers": 125,
+  "warnings": [],
+  "stl": "T8_Nut_Block_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 1113.442,
+  "grams": 3.9378,
+  "layers": 22,
+  "warnings": [],
+  "stl": "Top_Panel_Clip_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 1559.933,
+  "grams": 5.2349,
+  "layers": 27,
+  "warnings": [],
+  "stl": "Upper_Hinge_Clip_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 939.203,
+  "grams": 3.1205,
+  "layers": 22,
+  "warnings": [],
+  "stl": "Upper_Left_Panel_Clip_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 936.327,
+  "grams": 3.1257,
+  "layers": 22,
+  "warnings": [],
+  "stl": "Upper_Right_Panel_Clip_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": true,
+  "time_s": 2567.704,
+  "grams": 7.4789,
+  "layers": 144,
+  "warnings": [],
+  "stl": "XY_Joint_Left_Lower_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 2612.415,
+  "grams": 7.0295,
+  "layers": 124,
+  "warnings": [],
+  "stl": "XY_Joint_Left_Upper_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": true,
+  "time_s": 2548.167,
+  "grams": 7.4515,
+  "layers": 144,
+  "warnings": [],
+  "stl": "XY_Joint_Right_Lower_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 2608.909,
+  "grams": 7.0257,
+  "layers": 124,
+  "warnings": [],
+  "stl": "XY_Joint_Right_Upper_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 3183.671,
+  "grams": 8.705,
+  "layers": 142,
+  "warnings": [],
+  "stl": "X_Carriage_Body_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 4298.422,
+  "grams": 12.0601,
+  "layers": 89,
+  "warnings": [],
+  "stl": "[a]_A_Drive_Tensioner_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 568.41,
+  "grams": 1.4212,
+  "layers": 20,
+  "warnings": [],
+  "stl": "[a]_Foot_Accent_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 577.656,
+  "grams": 1.4812,
+  "layers": 20,
+  "warnings": [],
+  "stl": "[a]_Foot_Accent_B_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 807.708,
+  "grams": 1.9029,
+  "layers": 71,
+  "warnings": [],
+  "stl": "[a]_Idler_Cam_Lock_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 266.316,
+  "grams": 0.4189,
+  "layers": 42,
+  "warnings": [],
+  "stl": "[a]_Logo_Insert_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 237.165,
+  "grams": 0.6012,
+  "layers": 18,
+  "warnings": [],
+  "stl": "[a]_Rail_Stop_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 229.224,
+  "grams": 0.5621,
+  "layers": 22,
+  "warnings": [],
+  "stl": "[a]_Thumb_Nut_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 228.431,
+  "grams": 0.5621,
+  "layers": 22,
+  "warnings": [],
+  "stl": "[a]_Thumb_Nut_B_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 1127.085,
+  "grams": 3.435,
+  "layers": 90,
+  "warnings": [],
+  "stl": "[a]_Z_Endstop_Mount_2020.stl"
+ },
+ {
+  "rc": 0,
+  "support": false,
+  "time_s": 3340.734,
+  "grams": 9.5827,
+  "layers": 125,
+  "warnings": [],
+  "stl": "[a]_Z_Motor_Mount_2020.stl"
+ }
+]

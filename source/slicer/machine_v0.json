@@ -1,0 +1,7 @@
+{"type": "machine", "name": "V0.2 2020 (0.4)", "from": "User", "inherits": "", "version": "2.5.0.0",
+ "printer_technology": "FFF", "gcode_flavor": "klipper", "use_relative_e_distances": "1",
+ "printable_area": ["0x0", "120x0", "120x120", "0x120"], "printable_height": "120",
+ "nozzle_diameter": ["0.4"], "extruder_offset": ["0x0"], "retraction_length": ["0.5"],
+ "layer_gcode": "G92 E0", "machine_start_gcode": "PRINT_START", "machine_end_gcode": "PRINT_END",
+ "machine_max_acceleration_x": ["10000"], "machine_max_acceleration_extruding": ["10000"], "machine_max_acceleration_travel": ["10000"], "machine_max_acceleration_y": ["10000"],
+ "machine_max_speed_x": ["300"], "machine_max_speed_y": ["300"], "max_layer_height": ["0.28"], "min_layer_height": ["0.08"]}

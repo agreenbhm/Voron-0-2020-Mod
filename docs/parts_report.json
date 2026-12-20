@@ -1,0 +1,1441 @@
+{
+ "exported": [
+  {
+   "name": "A Drive Frame Lower",
+   "file": "A_Drive_Frame_Lower_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "A Drive Frame Lower"
+   ],
+   "size_mm": [
+    66.0,
+    57.0,
+    27.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "A Drive Frame Upper",
+   "file": "A_Drive_Frame_Upper_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "A Drive Frame Upper"
+   ],
+   "size_mm": [
+    66.0,
+    55.0,
+    27.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "A Drive Tensioner",
+   "file": "[a]_A_Drive_Tensioner_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "A Drive Tensioner"
+   ],
+   "size_mm": [
+    59.0,
+    33.0,
+    17.8
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "A Idler Lower",
+   "file": "A_Idler_Lower_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "A Idler Lower"
+   ],
+   "size_mm": [
+    20.0,
+    39.0,
+    16.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "A Idler Upper",
+   "file": "A_Idler_Upper_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "A Idler Upper"
+   ],
+   "size_mm": [
+    20.0,
+    39.0,
+    36.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "B Drive Frame Lower",
+   "file": "B_Drive_Frame_Lower_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "B Drive Frame Lower"
+   ],
+   "size_mm": [
+    66.0,
+    57.0,
+    27.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "B Drive Frame Upper",
+   "file": "B_Drive_Frame_Upper_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "B Drive Frame Upper"
+   ],
+   "size_mm": [
+    66.0,
+    55.0,
+    27.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "B Idler Lower",
+   "file": "B_Idler_Lower_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "B Idler Lower"
+   ],
+   "size_mm": [
+    20.0,
+    39.0,
+    25.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "B Idler Upper",
+   "file": "B_Idler_Upper_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "B Idler Upper"
+   ],
+   "size_mm": [
+    20.0,
+    39.0,
+    27.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Deck Panel Slot Insert",
+   "file": "Deck_Panel_Slot_Insert_2020",
+   "qty": 6,
+   "panel": false,
+   "kind": "new",
+   "aliases": [
+    "Deck Panel Slot Insert"
+   ],
+   "size_mm": [
+    4.6,
+    100.0,
+    6.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "flat face"
+   ]
+  },
+  {
+   "name": "Display Mounts",
+   "file": "Display_Mounts_2020_left + Display_Mounts_2020_right",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Display Mounts"
+   ],
+   "size_mm": [
+    84.4,
+    27.1,
+    42.1
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "override"
+   ]
+  },
+  {
+   "name": "Door Handle",
+   "file": "Door_Handle_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Door Handle"
+   ],
+   "size_mm": [
+    10.0,
+    25.5,
+    96.8
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "flat face"
+   ]
+  },
+  {
+   "name": "Door Latch",
+   "file": "Door_Latch_2020",
+   "qty": 2,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Door Latch"
+   ],
+   "size_mm": [
+    9.0,
+    20.0,
+    18.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Drag Chain Spacer",
+   "file": "Drag_Chain_Spacer_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "bed",
+   "aliases": [
+    "Drag Chain Spacer"
+   ],
+   "size_mm": [
+    10.0,
+    12.0,
+    21.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "flat face"
+   ]
+  },
+  {
+   "name": "Filament Runout Sensor Foot",
+   "file": "Filament_Runout_Sensor_Foot_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Filament Runout Sensor Foot"
+   ],
+   "size_mm": [
+    43.4,
+    31.8,
+    42.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Foot Accent",
+   "file": "[a]_Foot_Accent_2020",
+   "qty": 3,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Foot Accent"
+   ],
+   "size_mm": [
+    31.8,
+    31.8,
+    4.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Foot Accent B",
+   "file": "[a]_Foot_Accent_B_2020",
+   "qty": 2,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Foot Accent"
+   ],
+   "size_mm": [
+    31.8,
+    31.8,
+    4.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Front Bottom Left Clip",
+   "file": "Front_Bottom_Left_Clip_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Front Bottom Left Clip"
+   ],
+   "size_mm": [
+    37.8,
+    4.8,
+    35.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Front Bottom Right Hinge",
+   "file": "Front_Bottom_Right_Hinge_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Front Bottom Right Hinge"
+   ],
+   "size_mm": [
+    39.3,
+    4.8,
+    35.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Front Left Foot",
+   "file": "Front_Left_Foot_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Front Left Foot"
+   ],
+   "size_mm": [
+    31.8,
+    31.8,
+    42.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Front Left Skirt",
+   "file": "Front_Left_Skirt_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Front Left Skirt"
+   ],
+   "size_mm": [
+    52.9,
+    17.0,
+    42.1
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Front Right Foot",
+   "file": "Front_Right_Foot_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Front Right Foot"
+   ],
+   "size_mm": [
+    31.8,
+    31.8,
+    42.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Front Right Skirt",
+   "file": "Front_Right_Skirt_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Front Right Skirt"
+   ],
+   "size_mm": [
+    52.9,
+    17.0,
+    42.1
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Front Top Left Clip",
+   "file": "Front_Top_Left_Clip_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Front Top Left Clip"
+   ],
+   "size_mm": [
+    34.2,
+    4.9,
+    73.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Front Top Right Hinge",
+   "file": "Front_Top_Right_Hinge_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Front Top Right Hinge"
+   ],
+   "size_mm": [
+    35.7,
+    4.8,
+    73.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Headless Skirt Insert",
+   "file": "Headless_Skirt_Insert_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Headless Skirt Insert"
+   ],
+   "size_mm": [
+    85.2,
+    17.0,
+    42.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Hinge A Bottom",
+   "file": "Hinge_A_Bottom_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Hinge A Bottom"
+   ],
+   "size_mm": [
+    22.3,
+    16.8,
+    87.6
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Hinge A Top",
+   "file": "Hinge_A_Top_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Hinge A Top"
+   ],
+   "size_mm": [
+    20.0,
+    17.0,
+    44.4
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Hinge B Bottom",
+   "file": "Hinge_B_Bottom_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Hinge B Bottom"
+   ],
+   "size_mm": [
+    22.3,
+    16.8,
+    87.6
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Hinge B Top",
+   "file": "Hinge_B_Top_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Hinge B Top"
+   ],
+   "size_mm": [
+    20.0,
+    17.0,
+    44.4
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Idler Cam Lock",
+   "file": "[a]_Idler_Cam_Lock_2020",
+   "qty": 2,
+   "panel": false,
+   "kind": "cam",
+   "aliases": [
+    "Idler Cam Lock"
+   ],
+   "size_mm": [
+    16.0,
+    17.0,
+    14.2
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Left Bottom Panel Clip",
+   "file": "Left_Bottom_Panel_Clip_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Left Bottom Panel Clip"
+   ],
+   "size_mm": [
+    4.4,
+    37.7,
+    35.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Left Top Panel Clip",
+   "file": "Left_Top_Panel_Clip_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Left Top Panel Clip"
+   ],
+   "size_mm": [
+    4.4,
+    37.7,
+    73.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Logo Insert",
+   "file": "[a]_Logo_Insert_2020",
+   "qty": 2,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Logo Insert"
+   ],
+   "size_mm": [
+    15.0,
+    8.5,
+    15.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "flat face"
+   ]
+  },
+  {
+   "name": "Lower Hinge Clip",
+   "file": "Lower_Hinge_Clip_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Lower Hinge Clip"
+   ],
+   "size_mm": [
+    5.4,
+    40.2,
+    35.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Lower Left Clip",
+   "file": "Lower_Left_Clip_2020",
+   "qty": 3,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Lower Left Clip"
+   ],
+   "size_mm": [
+    4.4,
+    34.9,
+    22.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Lower Right Clip",
+   "file": "Lower_Right_Clip_2020",
+   "qty": 3,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Lower Right Clip"
+   ],
+   "size_mm": [
+    4.4,
+    34.9,
+    22.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "M2 Nut Strip",
+   "file": "M2_Nut_Strip_2020",
+   "qty": 5,
+   "panel": false,
+   "kind": "strip",
+   "aliases": [
+    "M2 Nut Strip"
+   ],
+   "size_mm": [
+    4.0,
+    145.0,
+    10.6
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "flat face"
+   ]
+  },
+  {
+   "name": "Mains Inlet Foot",
+   "file": "Mains_Inlet_Foot_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Mains Inlet Foot"
+   ],
+   "size_mm": [
+    89.9,
+    57.0,
+    61.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Middle Panel Clip",
+   "file": "Middle_Panel_Clip_2020",
+   "qty": 9,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Middle Panel Clip"
+   ],
+   "size_mm": [
+    4.4,
+    20.0,
+    25.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Rail Stop",
+   "file": "[a]_Rail_Stop_2020",
+   "qty": 2,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Rail Stop"
+   ],
+   "size_mm": [
+    3.6,
+    10.0,
+    20.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Rear Bed Mount Left",
+   "file": "Rear_Bed_Mount_Left_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "bed",
+   "aliases": [
+    "Rear Bed Mount Left"
+   ],
+   "size_mm": [
+    45.9,
+    40.7,
+    32.3
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Rear Bed Mount Right",
+   "file": "Rear_Bed_Mount_Right_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "bed",
+   "aliases": [
+    "Rear Bed Mount Right"
+   ],
+   "size_mm": [
+    48.4,
+    64.4,
+    32.3
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Rear Left Bottom Clip",
+   "file": "Rear_Left_Bottom_Clip_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Rear Left Bottom Clip"
+   ],
+   "size_mm": [
+    34.9,
+    4.4,
+    35.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Rear Right Bottom Clip",
+   "file": "Rear_Right_Bottom_Clip_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Rear Right Bottom Clip"
+   ],
+   "size_mm": [
+    34.9,
+    4.4,
+    35.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Rear Right Foot",
+   "file": "Rear_Right_Foot_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Rear Right Foot"
+   ],
+   "size_mm": [
+    31.8,
+    31.8,
+    42.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Right Bottom Side Panel Clip",
+   "file": "Right_Bottom_Side_Panel_Clip_2020",
+   "qty": 2,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Right Bottom Side Panel Clip"
+   ],
+   "size_mm": [
+    4.4,
+    37.7,
+    35.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Right Top Panel Clip",
+   "file": "Right_Top_Panel_Clip_2020",
+   "qty": 2,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Right Top Panel Clip"
+   ],
+   "size_mm": [
+    4.4,
+    37.7,
+    73.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Side Skirts Left",
+   "file": "Side_Skirts_Left_2020_front_half + Side_Skirts_Left_2020_rear_half",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Side Skirts Left"
+   ],
+   "size_mm": [
+    17.0,
+    190.9,
+    42.1
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "flat face"
+   ]
+  },
+  {
+   "name": "Side Skirts Right",
+   "file": "Side_Skirts_Right_2020_front_half + Side_Skirts_Right_2020_rear_half",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Side Skirts Right"
+   ],
+   "size_mm": [
+    17.0,
+    190.9,
+    42.1
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "flat face"
+   ]
+  },
+  {
+   "name": "Spool Holder",
+   "file": "Spool_Holder_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Spool Holder"
+   ],
+   "size_mm": [
+    20.0,
+    92.0,
+    60.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "flat face"
+   ]
+  },
+  {
+   "name": "Stealth Bed Front",
+   "file": "Stealth_Bed_Front_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "bed",
+   "aliases": [
+    "Stealth Bed Front"
+   ],
+   "size_mm": [
+    82.2,
+    24.2,
+    23.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Strain Relief Spacer",
+   "file": "Strain_Relief_Spacer_2020",
+   "qty": 2,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Strain Relief Spacer"
+   ],
+   "size_mm": [
+    6.5,
+    22.8,
+    6.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "flat face"
+   ]
+  },
+  {
+   "name": "T8 Nut Block",
+   "file": "T8_Nut_Block_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "bed",
+   "aliases": [
+    "T8 Nut Block"
+   ],
+   "size_mm": [
+    28.0,
+    44.2,
+    25.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Thumb Nut",
+   "file": "[a]_Thumb_Nut_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "bed_hw",
+   "aliases": [
+    "Thumb Nut"
+   ],
+   "size_mm": [
+    14.5,
+    15.0,
+    4.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "flat face"
+   ]
+  },
+  {
+   "name": "Thumb Nut B",
+   "file": "[a]_Thumb_Nut_B_2020",
+   "qty": 2,
+   "panel": false,
+   "kind": "bed_hw",
+   "aliases": [
+    "Thumb Nut"
+   ],
+   "size_mm": [
+    15.0,
+    15.0,
+    4.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "flat face"
+   ]
+  },
+  {
+   "name": "Top Panel Clip",
+   "file": "Top_Panel_Clip_2020",
+   "qty": 4,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Top Panel Clip"
+   ],
+   "size_mm": [
+    39.9,
+    39.9,
+    4.4
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Upper Hinge Clip",
+   "file": "Upper_Hinge_Clip_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Upper Hinge Clip"
+   ],
+   "size_mm": [
+    5.4,
+    40.4,
+    73.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Upper Left Panel Clip",
+   "file": "Upper_Left_Panel_Clip_2020",
+   "qty": 4,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Upper Left Panel Clip"
+   ],
+   "size_mm": [
+    4.4,
+    37.6,
+    35.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Upper Right Panel Clip",
+   "file": "Upper_Right_Panel_Clip_2020",
+   "qty": 4,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Upper Right Panel Clip"
+   ],
+   "size_mm": [
+    4.4,
+    37.7,
+    35.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "X Carriage Body",
+   "file": "X_Carriage_Body_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "X Carriage Body"
+   ],
+   "size_mm": [
+    34.0,
+    28.5,
+    36.2
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "XY Joint Left Lower",
+   "file": "XY_Joint_Left_Lower_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "xy",
+   "aliases": [
+    "XY Joint Left Lower"
+   ],
+   "size_mm": [
+    39.1,
+    35.7,
+    26.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "XY Joint Left Upper",
+   "file": "XY_Joint_Left_Upper_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "xy",
+   "aliases": [
+    "XY Joint Left Upper"
+   ],
+   "size_mm": [
+    39.5,
+    35.7,
+    24.8
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "XY Joint Right Lower",
+   "file": "XY_Joint_Right_Lower_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "xy",
+   "aliases": [
+    "XY Joint Right Lower"
+   ],
+   "size_mm": [
+    39.1,
+    35.7,
+    26.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "XY Joint Right Upper",
+   "file": "XY_Joint_Right_Upper_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "xy",
+   "aliases": [
+    "XY Joint Right Upper"
+   ],
+   "size_mm": [
+    39.5,
+    35.7,
+    24.8
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Z Endstop Mount",
+   "file": "[a]_Z_Endstop_Mount_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Z Endstop Mount"
+   ],
+   "size_mm": [
+    28.0,
+    32.2,
+    18.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Z Motor Mount",
+   "file": "[a]_Z_Motor_Mount_2020",
+   "qty": 1,
+   "panel": false,
+   "kind": "warp",
+   "aliases": [
+    "Z Motor Mount"
+   ],
+   "size_mm": [
+    48.6,
+    45.3,
+    25.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": [
+    "official"
+   ]
+  },
+  {
+   "name": "Bottom Panel",
+   "file": "Bottom_Panel_2020",
+   "qty": 1,
+   "panel": true,
+   "kind": "warp",
+   "aliases": [
+    "Bottom Panel"
+   ],
+   "size_mm": [
+    218.0,
+    220.5,
+    3.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": []
+  },
+  {
+   "name": "Deck Panel",
+   "file": "Deck_Panel_2020",
+   "qty": 1,
+   "panel": true,
+   "kind": "deck",
+   "aliases": [
+    "Deck Panel"
+   ],
+   "size_mm": [
+    209.0,
+    172.0,
+    3.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": []
+  },
+  {
+   "name": "Door Panel",
+   "file": "Door_Panel_2020",
+   "qty": 1,
+   "panel": true,
+   "kind": "warp",
+   "aliases": [
+    "Door Panel"
+   ],
+   "size_mm": [
+    217.0,
+    3.0,
+    244.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": []
+  },
+  {
+   "name": "Lower Rear Panel",
+   "file": "Lower_Rear_Panel_2020",
+   "qty": 1,
+   "panel": true,
+   "kind": "warp",
+   "aliases": [
+    "Lower Rear Panel"
+   ],
+   "size_mm": [
+    217.0,
+    3.0,
+    182.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": []
+  },
+  {
+   "name": "Mid Panel",
+   "file": "Mid_Panel_2020",
+   "qty": 1,
+   "panel": true,
+   "kind": "midpanel",
+   "aliases": [
+    "Mid Panel"
+   ],
+   "size_mm": [
+    240.0,
+    3.0,
+    162.1
+   ],
+   "instances_congruent": true,
+   "print_orientation": []
+  },
+  {
+   "name": "Side Panel",
+   "file": "Side_Panel_2020",
+   "qty": 2,
+   "panel": true,
+   "kind": "warp",
+   "aliases": [
+    "Side Panel"
+   ],
+   "size_mm": [
+    3.0,
+    217.0,
+    232.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": []
+  },
+  {
+   "name": "Tophat Side Panel",
+   "file": "Tophat_Side_Panel_2020",
+   "qty": 4,
+   "panel": true,
+   "kind": "warp",
+   "aliases": [
+    "Tophat Side Panel"
+   ],
+   "size_mm": [
+    217.0,
+    3.0,
+    73.5
+   ],
+   "instances_congruent": true,
+   "print_orientation": []
+  },
+  {
+   "name": "Tophat Top Panel",
+   "file": "Tophat_Top_Panel_2020",
+   "qty": 1,
+   "panel": true,
+   "kind": "warp",
+   "aliases": [
+    "Tophat Top Panel"
+   ],
+   "size_mm": [
+    217.0,
+    217.0,
+    3.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": []
+  },
+  {
+   "name": "Upper Rear Panel",
+   "file": "Upper_Rear_Panel_2020",
+   "qty": 1,
+   "panel": true,
+   "kind": "warp",
+   "aliases": [
+    "Upper Rear Panel"
+   ],
+   "size_mm": [
+    217.0,
+    3.0,
+    73.0
+   ],
+   "instances_congruent": true,
+   "print_orientation": []
+  }
+ ],
+ "unchanged_stock": {
+  "Spacer": 2,
+  "Tensioner Knob": 2,
+  "B Drive Tensioner": 1,
+  "Spacers": 2,
+  "Rear Skirt": 1,
+  "Display Diffuser": 1,
+  "Display Faceplate": 1,
+  "Encoder Knob": 1,
+  "Motor Panel": 1
+ }
+}

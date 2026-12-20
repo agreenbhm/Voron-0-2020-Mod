@@ -1,0 +1,1487 @@
+{
+ "A_Drive_Frame_Lower_2020": {
+  "R": [
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "official": "A_Drive_Frame_Lower_x1.stl",
+  "score_mm": 0.606,
+  "next_mm": 3.743,
+  "down_in_assembly": [
+   0,
+   0,
+   -1
+  ]
+ },
+ "A_Drive_Frame_Upper_2020": {
+  "R": [
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "official": "A_Drive_Frame_Upper_x1.stl",
+  "score_mm": 0.522,
+  "next_mm": 2.481,
+  "down_in_assembly": [
+   0,
+   0,
+   -1
+  ]
+ },
+ "[a]_A_Drive_Tensioner_2020": {
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  ],
+  "official": "[a]_A_Drive_Tensioner_x1.stl",
+  "score_mm": 0.442,
+  "next_mm": 1.164,
+  "down_in_assembly": [
+   0,
+   0,
+   1
+  ]
+ },
+ "A_Idler_Lower_2020": {
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "official": "A_Idler_Lower_x1.stl",
+  "score_mm": 0.258,
+  "next_mm": 1.448,
+  "down_in_assembly": [
+   0,
+   0,
+   -1
+  ]
+ },
+ "A_Idler_Upper_2020": {
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "official": "A_Idler_Upper_x1.stl",
+  "score_mm": 0.348,
+  "next_mm": 1.234,
+  "down_in_assembly": [
+   0,
+   0,
+   -1
+  ]
+ },
+ "B_Drive_Frame_Lower_2020": {
+  "R": [
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "official": "B_Drive_Frame_Lower_x1.stl",
+  "score_mm": 0.608,
+  "next_mm": 3.718,
+  "down_in_assembly": [
+   0,
+   0,
+   -1
+  ]
+ },
+ "B_Drive_Frame_Upper_2020": {
+  "R": [
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "official": "B_Drive_Frame_Upper_x1.stl",
+  "score_mm": 0.527,
+  "next_mm": 2.453,
+  "down_in_assembly": [
+   0,
+   0,
+   -1
+  ]
+ },
+ "B_Idler_Lower_2020": {
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "official": "B_Idler_Lower_x1.stl",
+  "score_mm": 0.311,
+  "next_mm": 1.46,
+  "down_in_assembly": [
+   0,
+   0,
+   -1
+  ]
+ },
+ "B_Idler_Upper_2020": {
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "official": "B_Idler_Upper_x1.stl",
+  "score_mm": 0.3,
+  "next_mm": 1.977,
+  "down_in_assembly": [
+   0,
+   0,
+   -1
+  ]
+ },
+ "Door_Latch_2020": {
+  "R": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Panel_Mounting/Door_Latch_x2.STL",
+  "score_mm": 0.19,
+  "next_mm": 1.01,
+  "down_in_assembly": [
+   -1,
+   0,
+   0
+  ]
+ },
+ "Filament_Runout_Sensor_Foot_2020": {
+  "R": [
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Skirts/Foot_Rear_Right_FRS_x1.STL",
+  "score_mm": 0.477,
+  "next_mm": 2.689,
+  "down_in_assembly": [
+   1,
+   0,
+   0
+  ]
+ },
+ "[a]_Foot_Accent_2020": {
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  ],
+  "official": "Skirts/[a]_Foot_Accent_B_x2.stl",
+  "score_mm": 0.18,
+  "next_mm": 0.679,
+  "down_in_assembly": [
+   0,
+   0,
+   1
+  ]
+ },
+ "[a]_Foot_Accent_B_2020": {
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  ],
+  "official": "Skirts/[a]_Foot_Accent_B_x2.stl",
+  "score_mm": 0.18,
+  "next_mm": 0.679,
+  "down_in_assembly": [
+   0,
+   0,
+   1
+  ]
+ },
+ "Front_Bottom_Left_Clip_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "official": "Panel_Mounting/Front_Bottom_Left_Clip_x1.stl",
+  "score_mm": 0.24,
+  "next_mm": 1.227,
+  "down_in_assembly": [
+   0,
+   -1,
+   0
+  ]
+ },
+ "Front_Bottom_Right_Hinge_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "official": "Panel_Mounting/Front_Bottom_Right_Hinge_x1.stl",
+  "score_mm": 0.238,
+  "next_mm": 1.152,
+  "down_in_assembly": [
+   0,
+   -1,
+   0
+  ]
+ },
+ "Front_Left_Foot_2020": {
+  "R": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Skirts/Foot_Front_Left_x1.STL",
+  "score_mm": 0.425,
+  "next_mm": 1.819,
+  "down_in_assembly": [
+   -1,
+   0,
+   0
+  ]
+ },
+ "Front_Left_Skirt_2020": {
+  "R": [
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "official": "Skirts/Front_Skirt_B_x1.STL",
+  "score_mm": 0.407,
+  "next_mm": 1.534,
+  "down_in_assembly": [
+   0,
+   1,
+   0
+  ]
+ },
+ "Front_Right_Foot_2020": {
+  "R": [
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Skirts/Foot_Front_Right_x1.STL",
+  "score_mm": 0.43,
+  "next_mm": 1.832,
+  "down_in_assembly": [
+   1,
+   0,
+   0
+  ]
+ },
+ "Front_Right_Skirt_2020": {
+  "R": [
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "official": "Skirts/Front_Skirt_A_x1.STL",
+  "score_mm": 0.41,
+  "next_mm": 1.543,
+  "down_in_assembly": [
+   0,
+   1,
+   0
+  ]
+ },
+ "Front_Top_Left_Clip_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "official": "Panel_Mounting/Front_Top_Left_Clip_x1.stl",
+  "score_mm": 0.299,
+  "next_mm": 1.942,
+  "down_in_assembly": [
+   0,
+   -1,
+   0
+  ]
+ },
+ "Front_Top_Right_Hinge_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "official": "Panel_Mounting/Front_Top_Right_Hinge_x1.stl",
+  "score_mm": 0.315,
+  "next_mm": 2.374,
+  "down_in_assembly": [
+   0,
+   -1,
+   0
+  ]
+ },
+ "Headless_Skirt_Insert_2020": {
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "official": "Skirts/Headless_Skirt_Insert.STL",
+  "score_mm": 0.525,
+  "next_mm": 1.438,
+  "down_in_assembly": [
+   0,
+   1,
+   0
+  ]
+ },
+ "Hinge_A_Bottom_2020": {
+  "R": [
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Tophat/TH_Hinge_A_Bottom_x1.stl",
+  "score_mm": 0.335,
+  "next_mm": 2.153,
+  "down_in_assembly": [
+   -1,
+   0,
+   0
+  ]
+ },
+ "Hinge_A_Top_2020": {
+  "R": [
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Tophat/TH_Hinge_A_Top_x1.stl",
+  "score_mm": 0.264,
+  "next_mm": 1.631,
+  "down_in_assembly": [
+   1,
+   0,
+   0
+  ]
+ },
+ "Hinge_B_Bottom_2020": {
+  "R": [
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Tophat/TH_Hinge_B_Bottom_x1.stl",
+  "score_mm": 0.317,
+  "next_mm": 2.123,
+  "down_in_assembly": [
+   1,
+   0,
+   0
+  ]
+ },
+ "Hinge_B_Top_2020": {
+  "R": [
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Tophat/TH_Hinge_B_Top_x1.stl",
+  "score_mm": 0.263,
+  "next_mm": 1.624,
+  "down_in_assembly": [
+   -1,
+   0,
+   0
+  ]
+ },
+ "[a]_Idler_Cam_Lock_2020": {
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "official": "[a]_Idler_Cam_Lock_x2.STL",
+  "score_mm": 0.147,
+  "next_mm": 0.5,
+  "down_in_assembly": [
+   0,
+   0,
+   -1
+  ]
+ },
+ "Left_Bottom_Panel_Clip_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Panel_Mounting/Left_Bottom_Rear_Panel_Clip_x1.stl",
+  "score_mm": 0.238,
+  "next_mm": 1.011,
+  "down_in_assembly": [
+   -1,
+   0,
+   0
+  ]
+ },
+ "Left_Top_Panel_Clip_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Panel_Mounting/Left_Top_Rear_Panel_Clip_x1.stl",
+  "score_mm": 0.307,
+  "next_mm": 2.208,
+  "down_in_assembly": [
+   -1,
+   0,
+   0
+  ]
+ },
+ "Lower_Hinge_Clip_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Panel_Mounting/Right_Bottom_Front_Hinge_x1.stl",
+  "score_mm": 0.256,
+  "next_mm": 1.154,
+  "down_in_assembly": [
+   1,
+   0,
+   0
+  ]
+ },
+ "Lower_Left_Clip_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Tophat/TH_Lower_Clip_x3.stl",
+  "score_mm": 0.202,
+  "next_mm": 1.31,
+  "down_in_assembly": [
+   -1,
+   0,
+   0
+  ]
+ },
+ "Lower_Right_Clip_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Tophat/TH_Lower_Clip_Mirror_x3.stl",
+  "score_mm": 0.202,
+  "next_mm": 1.272,
+  "down_in_assembly": [
+   -1,
+   0,
+   0
+  ]
+ },
+ "Mains_Inlet_Foot_2020": {
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "official": "Skirts/Foot_Rear_Left_Inlet_x1.STL",
+  "score_mm": 0.821,
+  "next_mm": 4.501,
+  "down_in_assembly": [
+   0,
+   1,
+   0
+  ]
+ },
+ "Middle_Panel_Clip_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Panel_Mounting/Middle_Clip_x9.stl",
+  "score_mm": 0.169,
+  "next_mm": 0.85,
+  "down_in_assembly": [
+   -1,
+   0,
+   0
+  ]
+ },
+ "[a]_Rail_Stop_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "[a]_Railstops_x5.stl",
+  "score_mm": 0.113,
+  "next_mm": 0.173,
+  "down_in_assembly": [
+   -1,
+   0,
+   0
+  ]
+ },
+ "Rear_Bed_Mount_Left_2020": {
+  "R": [
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "official": "Rear_Bed_Mount_Left_x1.stl",
+  "score_mm": 0.46,
+  "next_mm": 2.484,
+  "down_in_assembly": [
+   0,
+   0,
+   -1
+  ]
+ },
+ "Rear_Bed_Mount_Right_2020": {
+  "R": [
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "official": "Rear_Bed_Mount_Right_x1.stl",
+  "score_mm": 0.523,
+  "next_mm": 4.319,
+  "down_in_assembly": [
+   0,
+   0,
+   -1
+  ]
+ },
+ "Rear_Left_Bottom_Clip_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "official": "Panel_Mounting/Rear_Bottom_Left_Clip_x1.stl",
+  "score_mm": 0.235,
+  "next_mm": 0.936,
+  "down_in_assembly": [
+   0,
+   1,
+   0
+  ]
+ },
+ "Rear_Right_Bottom_Clip_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ]
+  ],
+  "official": "Panel_Mounting/Rear_Bottom_Right_Clip_x1.stl",
+  "score_mm": 0.225,
+  "next_mm": 0.936,
+  "down_in_assembly": [
+   0,
+   1,
+   0
+  ]
+ },
+ "Rear_Right_Foot_2020": {
+  "R": [
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Skirts/Foot_Rear_Right_Plain.STL",
+  "score_mm": 0.439,
+  "next_mm": 1.468,
+  "down_in_assembly": [
+   1,
+   0,
+   0
+  ]
+ },
+ "Right_Bottom_Side_Panel_Clip_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Panel_Mounting/Right_Bottom_Rear_Panel_Clip_x1.stl",
+  "score_mm": 0.242,
+  "next_mm": 1.003,
+  "down_in_assembly": [
+   -1,
+   0,
+   0
+  ]
+ },
+ "Right_Top_Panel_Clip_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Panel_Mounting/Right_Top_Rear_Panel_Clip_x1.stl",
+  "score_mm": 0.299,
+  "next_mm": 2.225,
+  "down_in_assembly": [
+   -1,
+   0,
+   0
+  ]
+ },
+ "Stealth_Bed_Front_2020": {
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "official": "Front_Bed_Mount_x1.stl",
+  "score_mm": 0.458,
+  "next_mm": 1.25,
+  "down_in_assembly": [
+   0,
+   0,
+   -1
+  ]
+ },
+ "T8_Nut_Block_2020": {
+  "R": [
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  ],
+  "official": "T8_Nut_Block_x1.stl",
+  "score_mm": 0.387,
+  "next_mm": 2.336,
+  "down_in_assembly": [
+   0,
+   0,
+   1
+  ]
+ },
+ "Top_Panel_Clip_2020": {
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  ],
+  "official": "Tophat/TH_Top_Clip_x4.stl",
+  "score_mm": 0.279,
+  "next_mm": 0.993,
+  "down_in_assembly": [
+   0,
+   0,
+   1
+  ]
+ },
+ "Upper_Hinge_Clip_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Panel_Mounting/Right_Top_Left_Hinge_x1.stl",
+  "score_mm": 0.341,
+  "next_mm": 2.54,
+  "down_in_assembly": [
+   1,
+   0,
+   0
+  ]
+ },
+ "Upper_Left_Panel_Clip_2020": {
+  "R": [
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Tophat/TH_Side_Clip_x4.stl",
+  "score_mm": 0.244,
+  "next_mm": 0.977,
+  "down_in_assembly": [
+   -1,
+   0,
+   0
+  ]
+ },
+ "Upper_Right_Panel_Clip_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "official": "Tophat/TH_Side_Clip_Mirror_x4.stl",
+  "score_mm": 0.247,
+  "next_mm": 0.993,
+  "down_in_assembly": [
+   -1,
+   0,
+   0
+  ]
+ },
+ "X_Carriage_Body_2020": {
+  "R": [
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "official": "X_Carriage_x1.stl",
+  "score_mm": 0.557,
+  "next_mm": 1.863,
+  "down_in_assembly": [
+   0,
+   -1,
+   0
+  ]
+ },
+ "XY_Joint_Left_Lower_2020": {
+  "R": [
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  ],
+  "official": "XY_Joint_Left_Lower_x1.stl",
+  "score_mm": 0.351,
+  "next_mm": 2.878,
+  "down_in_assembly": [
+   0,
+   0,
+   1
+  ]
+ },
+ "XY_Joint_Left_Upper_2020": {
+  "R": [
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  ],
+  "official": "XY_Joint_Left_Upper_x1.stl",
+  "score_mm": 0.324,
+  "next_mm": 3.115,
+  "down_in_assembly": [
+   0,
+   0,
+   1
+  ]
+ },
+ "XY_Joint_Right_Lower_2020": {
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  ],
+  "official": "XY_Joint_Right_Lower_x1.stl",
+  "score_mm": 0.346,
+  "next_mm": 2.873,
+  "down_in_assembly": [
+   0,
+   0,
+   1
+  ]
+ },
+ "XY_Joint_Right_Upper_2020": {
+  "R": [
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  ],
+  "official": "XY_Joint_Right_Upper_x1.stl",
+  "score_mm": 0.322,
+  "next_mm": 3.149,
+  "down_in_assembly": [
+   0,
+   0,
+   1
+  ]
+ },
+ "[a]_Z_Endstop_Mount_2020": {
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "official": "[a]_Z_Endstop_Mount_x1.STL",
+  "score_mm": 0.253,
+  "next_mm": 1.576,
+  "down_in_assembly": [
+   0,
+   0,
+   -1
+  ]
+ },
+ "[a]_Z_Motor_Mount_2020": {
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "official": "[a]_Z_Motor_Mount_x1.stl",
+  "score_mm": 0.402,
+  "next_mm": 2.059,
+  "down_in_assembly": [
+   0,
+   0,
+   -1
+  ]
+ }
+}

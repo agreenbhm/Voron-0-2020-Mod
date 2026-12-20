@@ -1,0 +1,12 @@
+{
+  "_about": "2020 extrusion profile used by every script. Measure your extrusion and edit these, then run ./rebuild.sh OUTDIR. Values: the seller drawing of the user's extrusion (B-type, 6 mm slot); the centre bore was tapped M5 successfully.",
+  "W": 20.0,
+  "slot": 6.2,
+  "lip": 1.8,
+  "cav_w": 11.0,
+  "cav_d": 6.1,
+  "cav_floor": 5.68,
+  "core": 7.8,
+  "bore": 4.2,
+  "fit_clearance": 0.2
+}

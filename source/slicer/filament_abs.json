@@ -1,0 +1,4 @@
+{"type": "filament", "name": "Generic ABS (V0)", "from": "User", "inherits": "", "version": "2.5.0.0",
+ "filament_type": ["ABS"], "filament_diameter": ["1.75"], "filament_density": ["1.04"],
+ "nozzle_temperature": ["250"], "nozzle_temperature_initial_layer": ["250"], "hot_plate_temp": ["105"],
+ "hot_plate_temp_initial_layer": ["105"], "filament_max_volumetric_speed": ["15"]}

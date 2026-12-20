@@ -1,0 +1,5 @@
+*.stl  binary
+*.step -diff linguist-generated
+*.glb  binary
+*.dxf  -diff linguist-generated
+*.png  binary
